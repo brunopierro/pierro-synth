@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pierro 1.0</title>
+<meta name="claude:search" content="Pierro 1.0 é um sintetizador analógico virtual polifônico que toca no navegador, inspirado nos polifônicos dos anos 80. Tem quatro osciladores por voz, cinco modelos de filtro, quatro envelopes, três LFOs, matriz de modulação, nove efeitos, arpejador, sequenciador de 16 passos, gravador de frases e 32 presets. Painel realista com laterais de madeira, knobs 3D, visor LCD, osciloscópio e teclado tocável com mouse, teclado do computador ou MIDI.">
+<meta name="theme-color" content="#1a1a1c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:ital,wght@1,800&family=VT323&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="synth">
+  <div class="cheek l" aria-hidden="true"></div>
+  <main class="body">
+    <header class="top">
+      <div class="brand"><span class="logo">Pierro</span><span class="ver">1.0</span><button type="button" id="power" class="power" aria-label="Ligar áudio / Start audio"></button></div>
+      <div class="lcdw">
+        <div class="lcd" aria-live="polite"><div id="lcd1">Pierro 1.0</div><div class="l2"><span id="lcd2"></span><span id="lcdv"></span></div></div>
+        <div class="pnav"><button type="button" id="pprev" class="tb">◀</button><select id="pre" aria-label="Preset"></select><button type="button" id="pnext" class="tb">▶</button></div>
+      </div>
+      <div class="acts" id="tb-actions"></div>
+      <div class="acts r" id="tb-right"></div>
+    </header>
+    <div id="panel" class="panel"></div>
+    <div id="deck" class="deck"></div>
+  </main>
+  <div class="cheek r" aria-hidden="true"></div>
+</div>
+<dialog id="dlg"></dialog>
+<script src="params.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
